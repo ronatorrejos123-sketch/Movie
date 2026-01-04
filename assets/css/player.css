@@ -1,0 +1,229 @@
+/**
+ * Player Styles
+ */
+
+.watch-page {
+    padding: var(--spacing-lg) 0;
+}
+
+.player-section {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-xl);
+}
+
+.player-container {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+.server-selector {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    background: var(--darker-bg);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.server-selector label {
+    font-weight: 600;
+    font-size: var(--font-size-base);
+}
+
+.server-selector select {
+    flex: 1;
+    max-width: 300px;
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: var(--card-bg);
+    color: var(--light-text);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    font-size: var(--font-size-base);
+    cursor: pointer;
+}
+
+.player-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    background: #000;
+}
+
+.player-wrapper iframe,
+.player-wrapper video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.movie-details {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-xl);
+}
+
+.movie-details .movie-title {
+    font-size: var(--font-size-xxl);
+    margin-bottom: var(--spacing-md);
+}
+
+.movie-meta-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-lg);
+    border-bottom: 1px solid var(--border-color);
+    font-size: var(--font-size-md);
+}
+
+.movie-meta-info > span {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.genres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+.genre-tag {
+    padding: var(--spacing-xs) var(--spacing-md);
+    background: var(--secondary-color);
+    border-radius: var(--border-radius);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+}
+
+.overview {
+    margin-bottom: var(--spacing-xl);
+}
+
+.overview h3 {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-md);
+    color: var(--primary-color);
+}
+
+.overview p {
+    line-height: 1.8;
+    color: var(--gray-text);
+    font-size: var(--font-size-base);
+}
+
+.cast-section h3 {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-md);
+    color: var(--primary-color);
+}
+
+.cast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.cast-member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.cast-member img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: var(--spacing-sm);
+}
+
+.no-photo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: var(--hover-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--spacing-sm);
+}
+
+.cast-info {
+    width: 100%;
+}
+
+.actor-name {
+    font-weight: 600;
+    font-size: var(--font-size-sm);
+    margin-bottom: var(--spacing-xs);
+}
+
+.character-name {
+    font-size: var(--font-size-sm);
+    color: var(--gray-text);
+}
+
+.similar-movies {
+    margin-top: var(--spacing-xl);
+}
+
+.similar-movies h2 {
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--spacing-lg);
+}
+
+.plyr {
+    --plyr-color-main: var(--primary-color);
+}
+
+.plyr__control--overlaid {
+    background: var(--primary-color);
+}
+
+.plyr__control:hover {
+    background: var(--primary-color);
+}
+
+.plyr__menu__container {
+    background: var(--card-bg);
+    color: var(--light-text);
+}
+
+.plyr__menu__container [role='menuitemradio'][aria-checked='true']::before {
+    background: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+    .movie-details {
+        padding: var(--spacing-md);
+    }
+    
+    .movie-details .movie-title {
+        font-size: var(--font-size-xl);
+    }
+    
+    .movie-meta-info {
+        gap: var(--spacing-md);
+        font-size: var(--font-size-sm);
+    }
+    
+    .cast-grid {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    }
+    
+    .cast-member img,
+    .no-photo {
+        width: 80px;
+        height: 80px;
+    }
+}

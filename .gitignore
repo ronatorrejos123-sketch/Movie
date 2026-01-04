@@ -1,0 +1,39 @@
+# Cache
+/cache/*
+!cache/.gitkeep
+
+# Logs
+/logs/*
+!logs/.gitkeep
+
+# Uploads
+/assets/images/uploads/*
+!assets/images/uploads/.gitkeep
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Composer
+/vendor/
+
+# Node modules (if using npm for frontend tools)
+node_modules/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Config with sensitive data
+includes/config.local.php
